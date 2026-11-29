@@ -338,6 +338,7 @@
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/samueeelsiu/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/samueeelsiu/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/samueeelsiu/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/samueeelsiu/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -589,4 +590,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/samueeelsiu/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/samueeelsiu/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
