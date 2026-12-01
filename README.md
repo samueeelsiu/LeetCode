@@ -159,6 +159,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/samueeelsiu/LeetCode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/samueeelsiu/LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/samueeelsiu/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/samueeelsiu/LeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/samueeelsiu/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/samueeelsiu/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -248,6 +249,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/samueeelsiu/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/samueeelsiu/LeetCode/tree/main/0437-path-sum-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/samueeelsiu/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/samueeelsiu/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/samueeelsiu/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/samueeelsiu/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -599,6 +601,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/samueeelsiu/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -620,4 +623,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/samueeelsiu/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 <!---LeetCode Topics End-->
