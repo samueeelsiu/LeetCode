@@ -30,6 +30,7 @@
 | [2409-count-days-spent-together](https://github.com/samueeelsiu/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/samueeelsiu/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/samueeelsiu/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/samueeelsiu/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/samueeelsiu/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 ## Dynamic Programming
@@ -376,6 +377,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/samueeelsiu/LeetCode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0224-basic-calculator](https://github.com/samueeelsiu/LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/samueeelsiu/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,6 +472,7 @@
 | [0054-spiral-matrix](https://github.com/samueeelsiu/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/samueeelsiu/LeetCode/tree/main/0067-add-binary/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/samueeelsiu/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
