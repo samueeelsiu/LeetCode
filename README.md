@@ -26,6 +26,7 @@
 | [0224-basic-calculator](https://github.com/samueeelsiu/LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0438-find-all-anagrams-in-a-string](https://github.com/samueeelsiu/LeetCode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0763-partition-labels](https://github.com/samueeelsiu/LeetCode/tree/main/0763-partition-labels/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/samueeelsiu/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/samueeelsiu/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/samueeelsiu/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/samueeelsiu/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
