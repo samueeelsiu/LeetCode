@@ -185,6 +185,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/samueeelsiu/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/samueeelsiu/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/samueeelsiu/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/samueeelsiu/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/samueeelsiu/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/samueeelsiu/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/samueeelsiu/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -407,6 +408,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/samueeelsiu/LeetCode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0224-basic-calculator](https://github.com/samueeelsiu/LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/samueeelsiu/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/samueeelsiu/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -530,6 +532,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/samueeelsiu/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/samueeelsiu/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
