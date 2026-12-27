@@ -40,6 +40,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/samueeelsiu/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/samueeelsiu/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/samueeelsiu/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/samueeelsiu/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -126,6 +127,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/samueeelsiu/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/samueeelsiu/LeetCode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/samueeelsiu/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/samueeelsiu/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -524,6 +526,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/samueeelsiu/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/samueeelsiu/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/samueeelsiu/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/samueeelsiu/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
