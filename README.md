@@ -218,6 +218,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/samueeelsiu/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/samueeelsiu/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/samueeelsiu/LeetCode/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/samueeelsiu/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -546,6 +547,7 @@
 | [2256-minimum-average-difference](https://github.com/samueeelsiu/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/samueeelsiu/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/samueeelsiu/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/samueeelsiu/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
