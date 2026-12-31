@@ -671,6 +671,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0851-loud-and-rich](https://github.com/samueeelsiu/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/samueeelsiu/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/samueeelsiu/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/samueeelsiu/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/samueeelsiu/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
